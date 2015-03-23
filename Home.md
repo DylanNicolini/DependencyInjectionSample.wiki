@@ -1,5 +1,5 @@
-* # Unit Testing Through Patterns of Dependency Injection
-* The technology stack is as follows: 
+# Unit Testing Through Patterns of Dependency Injection
+The technology stack is as follows: 
 + A WCF service hosted in IIS
 + AutoFac IOC container
 + XUnit unit testing framework
