@@ -1,9 +1,9 @@
 # Unit Testing Through Patterns of Dependency Injection
-•	The technology stack is as follows: 
-o	A WCF service hosted in IIS
-o	AutoFac IOC container
-o	XUnit unit testing framework
-o	Moq mocking framework
+* The technology stack is as follows: 
+* A WCF service hosted in IIS
+* AutoFac IOC container
+* XUnit unit testing framework
+* Moq mocking framework
 •	In the DependencyInjectionSample.WebHost an Inversion of Control container package known as AutoFac is used to inject the dependencies at runtime. A static class / method called the AutofacContainerBuilder.Build creates the dependencies that will be used throughout the runtime of the service. The SVC file that is found in this project references the AutoFac Service Host Factory for creation at runtime.
 •	The DependencyInjectionSample.Tests project exemplifies the use of a combination dependency injection (DI) and mocking patterns to allow for increased testability. Ultimately this works best when practicing a TDD / Test-First development practice.
 •	The EmployeeBusinessServiceTests.cs file displays the true power of dependency injection and specific concepts of mocking interfaces to test specific items of what would be, complex business logic. Encapsulating the business rules into specific classes (known as Validation Strategies) allows us to then inject specific rules for testing. This allows us to test the positive and negative use-cases for each rule independently of others.
