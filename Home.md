@@ -5,7 +5,7 @@ The technology stack is as follows:
 + XUnit unit testing framework
 + Moq mocking framework
 
--In the DependencyInjectionSample.WebHost an Inversion of Control container package known as AutoFac is used to inject the dependencies at runtime. A static class / method called the AutofacContainerBuilder.Build creates the dependencies that will be used throughout the runtime of the service. The SVC file that is found in this project references the AutoFac Service Host Factory for creation at runtime.
+* In the DependencyInjectionSample.WebHost an Inversion of Control container package known as AutoFac is used to inject the dependencies at runtime. A static class / method called the AutofacContainerBuilder.Build creates the dependencies that will be used throughout the runtime of the service. The SVC file that is found in this project references the AutoFac Service Host Factory for creation at runtime.
 
 The DependencyInjectionSample.Tests project exemplifies the use of a combination dependency injection (DI) and mocking patterns to allow for increased testability. Ultimately this works best when practicing a TDD / Test-First development practice.
 
